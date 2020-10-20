@@ -1,1 +1,1 @@
-![lake](https://www.shutterstock.com/image-photo/top-view-closeup-blue-water-rings-1111512254)
+![lake](https://images.app.goo.gl/SVpaA7h25veQJzFFA)
